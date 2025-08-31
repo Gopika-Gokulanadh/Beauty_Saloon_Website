@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.wrapper{
+  max-width: 430px;
+  width: 100%;
+  background: #fff;
+  padding: 34px;
+  border-radius: 6px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  margin-left:0px;
+}
+.wrapper h2{
+  position: relative;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+.wrapper h2::before{
+  content: '';
+  position: absolute;
+  left: 90px;
+  bottom: 0;
+  height: 3px;
+  width: 180px;
+  border-radius: 12px;
+  background: #d4af37;
+}
+.wrapper form{
+  margin-top: 30px;
+}
+.wrapper form .input-box{
+  height: 52px;
+  margin: 18px 0;
+}
+form .input-box input{
+  height: 100%;
+  width: 100%;
+  outline: none;
+  padding: 0 15px;
+  font-size: 17px;
+  font-weight: 400;
+  color: #333;
+  border: 1.5px solid #C7BEBE;
+  border-bottom-width: 2.5px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+.input-box input:focus,
+.input-box input:valid{
+  border-color: #d4af37;
+}
+form .policy{
+  display: flex;
+  align-items: center;
+}
+form h3{
+  color: #707070;
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: 10px;
+}
+.input-box.button input{
+  color: #fff;
+  letter-spacing: 1px;
+  border: none;
+  background: #d4af37;
+  cursor: pointer;
+}
+.input-box.button input:hover{
+  background: #d4af37;
+}
+form .text h3{
+ color: #333;
+ width: 100%;
+ text-align: center;
+}
+form .text h3 a{
+  color: #d4af37;
+  text-decoration: none;
+}
+form .text h3 a:hover{
+  text-decoration: underline;
+}
+
+/* Media query for mobile devices */
+@media screen and (max-width: 768px) {
+  .menu-items {
+      display: none; /* Hide the navigation links */
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      background-color: #333;
+      width: 100%;
+      padding: 10px;
+  }
+
+  .menu-icon {
+      display: block; /* Show the menu icon */
+      cursor: pointer;
+      color: #fff;
+  }
+
+  .menu-items ul {
+      flex-direction: column; /* Ensure menu items are displayed vertically */
+  }
+
+  .menu-items ul li {
+      margin: 10px 0;
+  }
+   /*for 2nd bar*/
+   .menu-items2 {
+     display: none; /* Hide the navigation links */
+     flex-direction: column;
+     position: absolute;
+     top: 60px;
+     left: 0;
+     background-color: #333;
+     width: 100%;
+     padding: 10px;
+  }
+  
+  .menu-icon2 {
+     display: block; /* Show the menu icon */
+     cursor: pointer;
+     color: #fff;
+  }
+  
+  .menu-items2 ul {
+     flex-direction: column; /* Ensure menu items are displayed vertically */
+  }
+  
+  .menu-items2 ul li {
+     margin: 10px 0;
+  }
+  
+  /*sliding images*/
+  .mySlides {
+     margin-top: 200px; /* Remove top margin */
+     width: 100%; /* Adjust width to fit the screen */
+     height: auto; /* Adjust height to maintain aspect ratio */
+ }
+
+ .slide-text {
+     position: absolute;
+     top: 50%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     color: white; /* Adjust text color */
+     font-size: 18px; /* Adjust font size */
+     text-align: center;
+     z-index: 1; /* Ensure the text appears on top of the images */
+ }
+
+ #p1 {
+     margin-top: -50px; /* Adjust margin as needed */
+     font-size: 36px; /* Adjust font size */
+ }
+#p2{
+     margin-top: 40px;
+}
+#p3{
+  margin-top: 50px;
+}
+ .slide-text-tagline {
+     position: absolute;
+     top: 60%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     color: white; /* Adjust text color */
+     font-size: 14px; /* Adjust font size */
+     text-align: center;
+     z-index: 1; /* Ensure the text appears on top of the images */
+     margin-top: 20px; /* Adjust margin as needed */
+ }
+
+ .readmore-button button {
+     display: inline-block;
+     background: transparent;
+     padding: 10px;
+     color: #fff;
+     justify-content: center;
+     border: transparent;
+     width: 150px; /* Adjust width */
+     letter-spacing: 1px;
+     font-weight: 500;
+     border: #fff solid 1px;
+     position: absolute;
+     top: 80%;
+     left: 50%;
+     transform: translate(-50%, -50%);
+     font-size: 18px; /* Adjust font size */
+     text-align: center;
+     z-index: 1; /* Ensure the text appears on top of the images */
+     margin-top: 150px; /* Adjust margin as needed */
+ }
+ /*dropdown*/
+ #services-dropdown {
+  display: none;
+  position: absolute; /* Position the dropdown content absolutely */
+  top: auto; /* Reset top positioning */
+  left: 0; /* Align with the left edge of the dropdown button */
+  width: 100%; /* Make the dropdown content full width */
+}
+
+/* Adjust the appearance of dropdown items */
+.dropdown-content a {
+  display: block; /* Display dropdown items as block elements */
+  padding: 12px 20px; /* Add padding */
+  text-align: center; /* Center-align text */
+}
+
+/* Show the dropdown content when the dropdown is active */
+.dropdown.active #services-dropdown {
+  display: block;
+}
+
+
+.wrapper {
+  max-width: 90%; /* Adjust width for smaller screens */
+   margin: 0 auto; /*Center align the form */
+  padding: 20px; /* Add padding for better spacing */
+  margin-left: 0px;
+}
+
+.wrapper h2::before {
+  left: 40%; /* Adjust position of the title underline */
+  width: 120px; /* Adjust width of the title underline */
+}
+
+/* Adjust input box styles */
+.wrapper form .input-box {
+  margin: 10px 0; /* Adjust margin for better spacing */
+}
+
+/* Adjust button styles */
+.wrapper form button[type="submit"] {
+  width: 100%; /* Make the button full width */
+  margin-top: 20px; /* Add margin for spacing */
+}
+}

@@ -1,0 +1,385 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display';
+}
+body{
+   background-color: #2b2b28;
+}
+
+ /*header style*/
+ #para{
+    top: 0;
+    background-color: black;
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+ }
+ #para a{
+    font-size: 35px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 16px;
+    letter-spacing: 2px;
+    float: right;
+    margin-right:10px;
+ }
+ #para a i{
+    color: #fff;
+    font-size: 22px;
+    margin-top:10px;
+    margin-right:20px;
+ }
+ #para a:hover{
+    color:#f0dc82 ;
+ }
+ .header{
+    position: fixed;
+    top: 45px;
+    width: 100%;
+    right:0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    padding: 33px 9%;
+    background: #2b2b28;
+ }
+ 
+.header img{
+   width:100px;
+   height: 100px;
+}
+ .header .logo{
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-left:-130px;
+ }
+
+ .header ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ 
+
+ .header ul li{
+    list-style: none;
+    margin-left: 20px;
+ }
+ 
+
+ .header ul li a{
+    text-decoration: none;
+    padding: 6px 15px;
+    color: #fff;
+    border-radius: 20px;
+    display: inline-block;
+
+ }
+ 
+
+
+ .header ul li a:hover,
+ .header ul li a.active
+ {
+    background: #fff;
+    color:#2b2b28;
+  
+ }
+ 
+
+ .service-button button{
+   display: inline-block;
+   background: transparent;
+   padding:10px;
+   color:#fff;
+   justify-content: center;
+   border: transparent; 
+   width: 200px;
+   letter-spacing: 1px;
+   font-weight: 500;
+   border:#fff solid 1px;
+   
+}
+.service-button button:hover{
+   background: #f0dc82;
+   color: black;
+}
+#menu-icon{
+   color: white;
+   font-size: 35px;
+   z-index: 10001;
+   cursor: pointer;
+}
+
+
+/*slide of images*/
+.mySlides {
+  margin-top: 200px;
+}
+.slide-text {
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: white; /* Adjust text color */
+   font-size: 24px; /* Adjust font size */
+   text-align: center;
+   z-index: 1; /* Ensure the text appears on top of the images */
+}
+#p1{
+   margin-top:-150px;
+   font-size: 60px;
+   letter-spacing: 1px;
+}
+.slide-text-tagline{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   color: white; /* Adjust text color */
+   font-size: 18px; /* Adjust font size */
+   text-align: center;
+   z-index: 1; /* Ensure the text appears on top of the images */
+   margin-top:100px;
+   letter-spacing: 1px;
+}
+.readmore-button button{
+   display: inline-block;
+   background: transparent;
+   padding:10px;
+   color:#fff;
+   justify-content: center;
+   border: transparent; 
+   width: 200px;
+   letter-spacing: 1px;
+   font-weight: 500;
+   border:#fff solid 1px;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   font-size: 24px; /* Adjust font size */
+   text-align: center;
+   z-index: 1; /* Ensure the text appears on top of the images */
+   margin-top:300px;
+}
+.readmore-button button:hover{
+   background: #fff;
+   color: #2b2b28;
+}
+
+
+
+/*chatgpt*/
+.navbar {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.menu-items {
+   display: flex;
+   align-items: center;
+}
+
+.menu-items ul {
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+   display: flex;
+}
+
+.menu-items ul li {
+   margin: 0 10px;
+}
+
+
+
+
+
+
+.menu-icon {
+   display: none; /* Initially hide the menu icon */
+}
+
+
+/* Dropdown content styling */
+/* Dropdown content styling */
+#services-dropdown{
+   display: none;
+}
+.dropdown-content {
+   display: none; /* Initially hide dropdown content */
+   position: absolute;
+   background-color: #2b2b28;
+   min-width: 160px;
+   z-index: 1;
+   top: calc(100% + 5px); /* Position the dropdown content below the dropdown button */
+   box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2); /* Add a box shadow */
+}
+
+.dropdown-content a {
+   color: #fff;
+   padding: 12px 16px;
+   text-decoration: none;
+}
+
+.dropdown-content a:hover {
+   background-color: #4CAF50;
+}
+
+/* Additional CSS for displaying options vertically */
+.dropdown.active .dropdown-content {
+   display: block; /* Display dropdown content when dropdown is active */
+}
+
+.dropdown.active .dropdown-content a {
+   display: block; /* Ensure dropdown items are displayed as block elements */
+}
+
+/* Media query for mobile devices */
+/* Media query for mobile devices */
+@media screen and (max-width: 768px) {
+   .menu-items {
+       display: none; /* Hide the navigation links */
+       flex-direction: column;
+       position: absolute;
+       top: 60px;
+       left: 0;
+       background-color: #333;
+       width: 100%;
+       padding: 10px;
+   }
+
+   .menu-icon {
+       display: block; /* Show the menu icon */
+       cursor: pointer;
+       color: #fff;
+   }
+
+   .menu-items ul {
+       flex-direction: column; /* Ensure menu items are displayed vertically */
+   }
+
+   .menu-items ul li {
+       margin: 10px 0;
+   }
+    /*for 2nd bar*/
+    .menu-items2 {
+      display: none; /* Hide the navigation links */
+      flex-direction: column;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      background-color: #333;
+      width: 100%;
+      padding: 10px;
+   }
+   
+   .menu-icon2 {
+      display: block; /* Show the menu icon */
+      cursor: pointer;
+      color: #fff;
+   }
+   
+   .menu-items2 ul {
+      flex-direction: column; /* Ensure menu items are displayed vertically */
+   }
+   
+   .menu-items2 ul li {
+      margin: 10px 0;
+   }
+   
+   /*sliding images*/
+   .mySlides {
+      margin-top: 200px; /* Remove top margin */
+      width: 100%; /* Adjust width to fit the screen */
+      height: auto; /* Adjust height to maintain aspect ratio */
+  }
+
+  .slide-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white; /* Adjust text color */
+      font-size: 18px; /* Adjust font size */
+      text-align: center;
+      z-index: 1; /* Ensure the text appears on top of the images */
+  }
+
+  #p1 {
+      margin-top: -50px; /* Adjust margin as needed */
+      font-size: 36px; /* Adjust font size */
+  }
+#p2{
+      margin-top: 40px;
+}
+#p3{
+   margin-top: 50px;
+}
+  .slide-text-tagline {
+      position: absolute;
+      top: 60%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white; /* Adjust text color */
+      font-size: 14px; /* Adjust font size */
+      text-align: center;
+      z-index: 1; /* Ensure the text appears on top of the images */
+      margin-top: 20px; /* Adjust margin as needed */
+  }
+
+  .readmore-button button {
+      display: inline-block;
+      background: transparent;
+      padding: 10px;
+      color: #fff;
+      justify-content: center;
+      border: transparent;
+      width: 150px; /* Adjust width */
+      letter-spacing: 1px;
+      font-weight: 500;
+      border: #fff solid 1px;
+      position: absolute;
+      top: 80%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 18px; /* Adjust font size */
+      text-align: center;
+      z-index: 1; /* Ensure the text appears on top of the images */
+      margin-top: 150px; /* Adjust margin as needed */
+  }
+  /*dropdown*/
+  #services-dropdown {
+   display: none;
+   position: absolute; /* Position the dropdown content absolutely */
+   top: auto; /* Reset top positioning */
+   left: 0; /* Align with the left edge of the dropdown button */
+   width: 100%; /* Make the dropdown content full width */
+}
+
+/* Adjust the appearance of dropdown items */
+.dropdown-content a {
+   display: block; /* Display dropdown items as block elements */
+   padding: 12px 20px; /* Add padding */
+   text-align: center; /* Center-align text */
+}
+
+/* Show the dropdown content when the dropdown is active */
+.dropdown.active #services-dropdown {
+   display: block;
+}
+}
